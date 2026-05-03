@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Nath Kirana & General Store</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+
+        .offer-strip {
+            background: #d63031;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .navbar {
+            background: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo { font-weight: bold; color: #ff5500; font-size: 1.6rem; }
+
+        /* THE SPLIT BANNER SECTION */
+        .split-banner {
+            display: flex;
+            height: 500px;
+            width: 100%;
+            position: relative;
+            border-bottom: 6px solid #ff9900;
+        }
+
+        .left-side, .right-side {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* LEFT SIDE: FRESH VEGETABLES */
+        .left-side {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=1200');
+            background-color: #27ae60;
+        }
+
+        /* RIGHT SIDE: YOUR IMAGE OF MIXED DALS (dals.jpg) */
+        .right-side {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('dals.jpg');
+            background-color: #e67e22; 
+        }
+
+        .banner-label {
+            font-size: 2.8rem;
+            font-weight: 900;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .banner-sub {
+            font-size: 1.1rem;
+            background: rgba(0,0,0,0.6);
+            padding: 8px 20px;
+            border-radius: 30px;
+            margin-top: 15px;
+            font-weight: bold;
+            backdrop-filter: blur(5px);
+            border: 1px solid white;
+        }
+
+        .floating-title {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 30px 60px;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+            text-align: center;
+            z-index: 20;
+            border: 5px solid #ff5500;
+            min-width: 350px;
+        }
+
+        .floating-title h1 { margin: 0; color: #333; font-size: 2.5rem; }
+        .floating-title p { margin: 10px 0 0; color: #ff5500; font-weight: bold; letter-spacing: 3px; }
+
+        .container {
+            max-width: 1200px;
+            margin: 120px auto 60px;
+            padding: 0 20px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            border: 1px solid #eee;
+        }
+
+        .card .icon { font-size: 65px; display: block; margin-bottom: 20px; }
+
+        footer {
+            background: #111;
+            color: white;
+            padding: 60px 5% 30px;
+            margin-top: 80px;
+        }
+
+        .call-btn {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .call-btn:hover {
+            background: #219150;
+            transform: scale(1.05);
+        }
+
+        .made-by {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #666;
+            border-top: 1px dotted #444;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="offer-strip">🛒 Best Price on Tur, Moong, Masoor Dal & Fresh Vegetables! 🛒</div>
+
+    <nav class="navbar">
+        <div class="logo">Shri Nath Kirana</div>
+        <div style="font-weight: 600; color: #ff5500;">📍 Kudale Vasti, Khor, Pune</div>
+    </nav>
+
+    <div class="split-banner">
+        
+        <div class="left-side">
+            <h2 class="banner-label">FRESH<br>VEGETABLES</h2>
+            <div class="banner-sub">Farm-Fresh Quality</div>
+        </div>
+
+        <div class="right-side">
+            <h2 class="banner-label">ALL TYPES<br>OF DALS</h2>
+            <div class="banner-sub">Premium Pulses & Dals</div>
+        </div>
+
+        <div class="floating-title">
+            <h1>Shri Nath Kirana</h1>
+            <p>GENERAL STORE</p>
+            <a href="tel:913001897" class="call-btn" style="padding: 10px 20px; font-size: 0.9rem; margin-top: 15px;">Call Now</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="product-grid">
+            <div class="card"><span class="icon">🥦</span><h3>Fresh Veggies</h3><p>Daily hand-picked greens.</p></div>
+            <div class="card"><span class="icon">🍲</span><h3>All Dals</h3><p>Tur, Moong, Masoor, Urad & Chana Dal.</p></div>
+            <div class="card"><span class="icon">🌾</span><h3>Rice & Wheat</h3><p>High Quality Grains.</p></div>
+            <div class="card"><span class="icon">🌻</span><h3>Cooking Oil</h3><p>Sunflower & Groundnut Oil.</p></div>
+            <div class="card"><span class="icon">🥛</span><h3>Dairy Milk</h3><p>Milk, Ghee & Paneer.</p></div>
+            <div class="card"><span class="icon">🥤</span><h3>Cold Drinks</h3><p>Chilled Juices & Sodas.</p></div>
+            <div class="card"><span class="icon">🌶️</span><h3>Pure Masala</h3><p>Authentic Indian Spices.</p></div>
+            <div class="card"><span class="icon">🍬</span><h3>General Store</h3><p>Essentials & Snacks.</p></div>
+        </div>
+    </div>
+
+    <footer>
+        <div style="text-align: center;">
+            <h4 style="color: #ff9900; font-size: 1.5rem; margin-bottom: 10px;">Sunil Kudale</h4>
+            <p>📞 913001897 | 📍 Kudale Vasti, Khor, Pune</p>
+            <a href="tel:913001897" class="call-btn">Call Now</a>
+        </div>
+        <div class="made-by">
+            &copy; 2026 Shri Nath Kirana & General Store | <strong>Website made by Ganesh Kudale</strong>
+        </div>
+    </footer>
+
+</body>
+</html>
